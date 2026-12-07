@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Dumorii" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.Dumorii.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/maroon</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/mascot_face</item>
+        <item name="postSplashScreenTheme">@style/Theme.Dumorii</item>
+        <item name="android:windowBackground">#2A0508</item>
+    </style>
+    
+</resources>
